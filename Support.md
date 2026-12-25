@@ -20,7 +20,15 @@ The flag comes back a few cards later, then again a little later, until you know
 
 ### When does a flag count as learned?
 
-When you still know it a week later. Flags you know come back after 1, 3, 7, 21 and 60 days, and from the 7-day step on they count as learned. Until then they show as "learning". A flag you know the very first time you ever see it counts as learned straight away.
+As soon as you know it again on a later day. A flag you missed comes back the next day, and if you know it then, it counts as learned. Until then it shows as "learning". Flags you know come back after 1, 3, 7, 21 and 60 days. A flag you know the very first time you see it counts as learned straight away.
+
+### I tapped the wrong answer. Can I take it back?
+
+Yes. Tap Undo next to the close button and the flag comes back unanswered.
+
+### Can I practice a flag I'm unsure of?
+
+Yes. Open Missed flags on the home screen, tap Add flags, and pick flags by searching or by continent. They count as learned once you know them again on a later day.
 
 ### Why did my answers not count today?
 
